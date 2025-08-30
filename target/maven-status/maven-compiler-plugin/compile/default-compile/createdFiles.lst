@@ -1,0 +1,4 @@
+com\example\action\AddAction.class
+com\example\dao\UserDAO.class
+com\example\model\User.class
+com\example\action\UserAction.class
